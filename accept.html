@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Demandes acceptées</title>
+  <link rel="stylesheet" href="accept.css" />
+  <link rel="icon" type="image/png" href="téléchargement.png" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img src="téléchargement.png" alt="Logo CHU" class="logo" />
+      <button class="logout">Se déconnecter</button>
+    </header>
+
+    <h1>Demandes de stage acceptées</h1>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Nom complet</th>
+          <th>Etablissement</th>
+          <th>Filière</th>
+          <th>Période</th>
+          <th>Statut administratif</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Fethi Aya</td>
+          <td>Fmpo</td>
+          <td>Pharmacie</td>
+          <td>3 MOIS<br>01/05/25–01/08/25</td>
+          <td><span class="status waiting">en attente</span></td>
+        </tr>
+        <tr>
+          <td>Zaoui Amine</td>
+          <td>Fmpo</td>
+          <td>Médecine</td>
+          <td>2 MOIS<br>01/06/25–01/08/25</td>
+          <td><span class="status complete">complété</span></td>
+        </tr>
+        <tr>
+          <td>Nouri Israe</td>
+          <td>Ensa</td>
+          <td>MGSI</td>
+          <td>1 MOIS<br>14/07/25–14/08/25</td>
+          <td><span class="status waiting">en attente</span></td>
+        </tr>
+        <tr>
+          <td>Daoudi Hayat</td>
+          <td>Ensa</td>
+          <td>ITIRC</td>
+          <td>1 MOIS<br>08/07/25–08/08/25</td>
+          <td><span class="status complete">complété</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="action">
+      <button class="generate-btn">Générer documents</button>
+    </div>
+  </div>
+</body>
+</html>

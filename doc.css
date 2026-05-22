@@ -1,0 +1,96 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+  border: 5px solid #162D49;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 30px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  width: 120px;
+}
+
+.logout {
+  background-color: #f9e8c8;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+h1 {
+  text-align: center;
+  margin: 40px 0 20px;
+  font-size: 24px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+thead {
+  border-bottom: 2px solid #000;
+}
+
+th, td {
+  padding: 14px 16px;
+  text-align: left;
+  font-size: 16px;
+}
+
+th {
+  font-weight: bold;
+}
+
+td button {
+  margin-right: 8px;
+}
+
+.btn {
+  border: none;
+  border-radius: 10px;
+  padding: 6px 14px;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.btn.beige {
+  background-color: #f9e8c8;
+  color: #000;
+}
+
+.btn.blue {
+  background-color: #aac4e9;
+  color: #000;
+}
+
+.action {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 30px;
+}
+
+.generate-btn {
+  background-color: #f9e8c8;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 20px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 16px;
+}
